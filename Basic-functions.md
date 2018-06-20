@@ -1,0 +1,4 @@
+- foreach
+- map
+- filter
+- order
