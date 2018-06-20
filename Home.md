@@ -1,4 +1,4 @@
 Welcome to the Streams wiki!
 
 ## Functions
-- [basic](/Basic-functions)
+- [basic](https://github.com/StanleyProjects/Streams/wiki/Basic-functions)
