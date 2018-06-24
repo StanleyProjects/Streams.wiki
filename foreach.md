@@ -1,5 +1,5 @@
 ## Examples
-### < java8
+### < java 8
 ```java
 <T> void oldExample(Collection<T> collection)
 {
@@ -21,7 +21,7 @@
            });
 }
 ```
-### java8
+### java 8
 ```java
 void java8Example(Collection<?> collection)
 {
