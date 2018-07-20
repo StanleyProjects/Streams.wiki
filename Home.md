@@ -1,13 +1,19 @@
 Welcome to the Streams wiki!
 ---
 
-Bintray
+### Bintray:
+- Organization [Stanley Projects](https://bintray.com/stnlprjcts)
+- Repository [tools](https://bintray.com/stnlprjcts/tools)
+- Package [streams](https://bintray.com/stnlprjcts/tools/streams)
 
 [![Download](https://api.bintray.com/packages/stnlprjcts/tools/streams/images/download.svg)](https://bintray.com/stnlprjcts/tools/streams/_latestVersion)
 
-Gradle
+### Integration
 ```groovy
-compile 'stnlprjcts.tools:streams:0.01.02'
+dependencies {
+  ...
+  compile 'stnlprjcts.tools:streams:0.01.02'
+}
 ```
 
 ## Functions
