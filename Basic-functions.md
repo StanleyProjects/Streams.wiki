@@ -1,4 +1,4 @@
 - [foreach](https://github.com/StanleyProjects/Streams/wiki/foreach)
-- map
+- [map](https://github.com/StanleyProjects/Streams/wiki/map)
 - filter
 - order
