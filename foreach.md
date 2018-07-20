@@ -21,7 +21,7 @@
            });
 }
 ```
-### java 8
+### java 8+
 ```java
 void java8Example(Collection<?> collection)
 {
