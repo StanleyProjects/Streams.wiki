@@ -18,3 +18,6 @@ dependencies {
 
 ## Functions
 - [basic](https://github.com/StanleyProjects/Streams/wiki/Basic-functions)
+
+## Features
+- [collect](https://github.com/StanleyProjects/Streams/wiki/collect)
