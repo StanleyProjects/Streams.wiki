@@ -38,3 +38,25 @@ void streamsExample(Collection<Integer> source)
                                         .intValue());
 }
 ```
+
+with custom collectors
+### < java 8
+```java
+<T> void streamsExample(Collection<T> source)
+{
+    System.out.println(Streams.from(source).turn(To.<T>list()));
+}
+```
+### java 8+
+```java
+void java8Example(Collection<?> source)
+{
+    System.out.println(source.stream()
+                             .collect(Collectors.toList()));
+}
+void streamsExample(Collection<?> source)
+{
+    System.out.println(Streams.from(source)
+                              .turn(To.list()));
+}
+```
