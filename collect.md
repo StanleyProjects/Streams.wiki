@@ -39,7 +39,7 @@ void streamsExample(Collection<Integer> source)
 }
 ```
 
-with custom collectors
+or with custom collectors
 ### < java 8
 ```java
 <T> void streamsExample(Collection<T> source)
