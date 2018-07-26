@@ -6,10 +6,10 @@ Welcome to the Streams wiki!
 - Repository [tools](https://bintray.com/stnlprjcts/tools)
 - Package [streams](https://bintray.com/stnlprjcts/tools/streams)
 
+[![Download](https://api.bintray.com/packages/stnlprjcts/tools/streams/images/download.svg)](https://bintray.com/stnlprjcts/tools/streams/_latestVersion)
+
 ### Issues:
 You can follow the progress on the [scrum desk](https://trello.com/b/qBq66epC/streams).
-
-[![Download](https://api.bintray.com/packages/stnlprjcts/tools/streams/images/download.svg)](https://bintray.com/stnlprjcts/tools/streams/_latestVersion)
 
 ### Integration
 ```groovy
