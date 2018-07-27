@@ -16,7 +16,7 @@ void oldCutExample(Collection<Integer> source)
     }
     System.out.println("Result from " +start+ " to " + end + ": " + Arrays.toString(result));
 }
-void oldTailExample(Collection<Integer> source)
+void oldTailExample(Collection<String> source)
 {
     List<String> copy = new ArrayList<String>(source);
     int count = 4;
@@ -29,7 +29,7 @@ void oldTailExample(Collection<Integer> source)
     }
     System.out.println("Tail with " + count + " count: " + Arrays.toString(tail));
 }
-void oldHeadExample(Collection<Integer> source)
+void oldHeadExample(Collection<String> source)
 {
     List<String> copy = new ArrayList<String>(source);
     int count = 4;
@@ -54,20 +54,20 @@ void streamsExample(Collection<Integer> source)
         }
     }, start, end).turn(To.<Integer>list()));
     int count = 4;
-    System.out.println("Tail with " + count + " count: " + Streams.from(source).tail(new Comparator<String>()
+    System.out.println("Tail with " + count + " count: " + Streams.from(source).tail(new Comparator<Integer>()
     {
-        public int compare(String o1, String o2)
+        public int compare(Integer o1, Integer o2)
         {
-            return o1.compareTo(o2);
+            return o1 < o2 ? -1 : o1 > o2 ? 1 : 0;
         }
-    }, count).turn(To.<String>list()));
-    System.out.println("Head with " + count + " count: " + Streams.from(source).head(new Comparator<String>()
+    }, count).turn(To.<Integer>list()));
+    System.out.println("Head with " + count + " count: " + Streams.from(source).head(new Comparator<Integer>()
     {
-        public int compare(String o1, String o2)
+        public int compare(Integer o1, Integer o2)
         {
-            return o1.compareTo(o2);
+            return o1 < o2 ? -1 : o1 > o2 ? 1 : 0;
         }
-    }, count).turn(To.<String>list()));
+    }, count).turn(To.<Integer>list()));
 }
 ```
 ### java 8+
@@ -84,12 +84,12 @@ void java8Example(Collection<Integer> source)
     int count = 4;
     System.out.println("Tail with " + count + " count: "
         + source.stream()
-                .sorted(String::compareTo)
+                .sorted(Integer::compareTo)
                 .limit(count)
                 .collect(Collectors.toList()));
     System.out.println("Head with " + count + " count: "
         + source.stream()
-                .sorted(String::compareTo)
+                .sorted(Integer::compareTo)
                 .collect(Collectors.toList())
                 .subList(source.size()-count, source.size()));
 }
@@ -104,11 +104,11 @@ void streamsExample(Collection<Integer> source)
     int count = 4;
     System.out.println("Tail with " + count + " count: "
         + Streams.from(source)
-                 .tail(String::compareTo, count)
+                 .tail(Integer::compareTo, count)
                  .turn(To.list()));
     System.out.println("Head with " + count + " count: "
         + Streams.from(source)
-                 .head(String::compareTo, count)
+                 .head(Integer::compareTo, count)
                  .turn(To.list()));
 }
 ```
