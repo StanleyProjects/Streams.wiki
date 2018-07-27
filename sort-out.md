@@ -1,5 +1,6 @@
 ## Examples
 ### < java 8
+cut from start index (include) to end index (exclude)
 ```java
 void oldCutExample(Collection<Integer> source)
 {
@@ -16,6 +17,9 @@ void oldCutExample(Collection<Integer> source)
     }
     System.out.println("Result from " +start+ " to " + end + ": " + Arrays.toString(result));
 }
+```
+cut `n` elements from `0`
+```java
 void oldTailExample(Collection<String> source)
 {
     List<String> copy = new ArrayList<String>(source);
@@ -29,6 +33,9 @@ void oldTailExample(Collection<String> source)
     }
     System.out.println("Tail with " + count + " count: " + Arrays.toString(tail));
 }
+```
+cut `n` elements from `size-n`
+```java
 void oldHeadExample(Collection<String> source)
 {
     List<String> copy = new ArrayList<String>(source);
@@ -42,6 +49,9 @@ void oldHeadExample(Collection<String> source)
     }
     System.out.println("Head with " + count + " count: " + Arrays.toString(head));
 }
+```
+
+```java
 void streamsExample(Collection<Integer> source)
 {
     int start = 3;
