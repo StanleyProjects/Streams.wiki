@@ -86,17 +86,22 @@ void java8Example(Collection<Integer> source)
 {
     int start = 3;
     int end = 7;
+
     System.out.println("Result from " +start+ " to " + end + ": "
         + source.stream()
                 .sorted(Integer::compareTo)
                 .collect(Collectors.toList())
                 .subList(start, end));
+
+
     int count = 4;
+
     System.out.println("Tail with " + count + " count: "
         + source.stream()
                 .sorted(Integer::compareTo)
                 .limit(count)
                 .collect(Collectors.toList()));
+
     System.out.println("Head with " + count + " count: "
         + source.stream()
                 .sorted(Integer::compareTo)
@@ -107,15 +112,20 @@ void streamsExample(Collection<Integer> source)
 {
     int start = 3;
     int end = 7;
+
     System.out.println("Result from " +start+ " to " + end + ": "
         + Streams.from(source)
                  .cut(Integer::compareTo, start, end)
                  .turn(To.list()));
+
+
     int count = 4;
+
     System.out.println("Tail with " + count + " count: "
         + Streams.from(source)
                  .tail(Integer::compareTo, count)
                  .turn(To.list()));
+
     System.out.println("Head with " + count + " count: "
         + Streams.from(source)
                  .head(Integer::compareTo, count)
