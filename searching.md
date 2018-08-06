@@ -51,6 +51,9 @@ void java8Example(List<String> source)
         " and last object is \"" + source.stream().max(String::compareTo).get() + "\"" +
         " in alphabetic order");
 }
+```
+
+```java
 void streamsExample(List<String> source)
 {
     Stream<String> stream = Streams.from(source);
