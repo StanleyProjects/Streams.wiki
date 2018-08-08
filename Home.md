@@ -15,7 +15,7 @@ You can follow the progress on the [scrum desk](https://trello.com/b/qBq66epC/st
 ```groovy
 dependencies {
   ...
-  compile 'stnlprjcts.tools:streams:![Download](https://api.bintray.com/packages/stnlprjcts/tools/streams/images/download.svg)'
+  compile 'stnlprjcts.tools:streams:0.02.02'
 }
 ```
 
