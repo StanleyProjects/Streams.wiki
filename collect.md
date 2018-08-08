@@ -1,62 +1,33 @@
-## Examples
-### < java 8
-```java
-void oldExample(Collection<Integer> source)
-{
-    int sum = 0;
-    for(int it: source)
-    {
-        sum += it;
-    }
-    System.out.println("Sum: " + sum);
-}
-void streamsExample(Collection<Integer> source)
-{
-    System.out.println("Sum: " + Streams.from(source).turn(new AtomicInteger(), new BiConsumer<AtomicInteger, Integer>()
-    {
-        public void accept(AtomicInteger r, Integer it)
-        {
-            r.getAndAdd(it);
-        }
-    }).intValue());
-}
-```
-### java 8+
-```java
-void java8Example(Collection<Integer> source)
-{
-    System.out.println("Sum: " + source.stream()
-                                       .collect(AtomicInteger::new,
-                                           AtomicInteger::getAndAdd,
-                                           (left, right) -> left.getAndAdd(right.intValue()))
-                                       .intValue());
-}
-void streamsExample(Collection<Integer> source)
-{
-    System.out.println("Sum: " + Streams.from(source)
-                                        .turn(new AtomicInteger(), AtomicInteger::getAndAdd)
-                                        .intValue());
-}
-```
+Collect data into an object with [custom collectors](https://github.com/StanleyProjects/Streams/wiki/Collect-with-custom-collectors) or with static collectors
 
-or with custom collectors
 ### < java 8
 ```java
-<T> void streamsExample(Collection<T> source)
+<T> void streamsExample(Collection<String> source)
 {
-    System.out.println(Streams.from(source).turn(To.<T>list()));
+    System.out.println("List<String> = "
+        + Streams.from(source).turn(To.<String>list()));
+    System.out.println("Map<String, List<String>> = "
+        + Streams.from(source).turn(To.group(new Function<String, String>() {
+            public String apply(String it) {
+                return it.substring(0, 1);
+            }
+        })));
 }
 ```
 ### java 8+
 ```java
-void java8Example(Collection<?> source)
+void java8Example(Collection<String> source)
 {
-    System.out.println(source.stream()
-                             .collect(Collectors.toList()));
+    System.out.println("List<String> = "
+        + source.stream().collect(Collectors.toList()));
+    System.out.println("Map<String, List<String>> = "
+        + source.stream().collect(Collectors.groupingBy(it -> it.substring(0, 1)));
 }
-void streamsExample(Collection<?> source)
+void streamsExample(Collection<String> source)
 {
-    System.out.println(Streams.from(source)
-                              .turn(To.list()));
+    System.out.println("List<String> = "
+        + Streams.from(source).turn(To.list()));
+    System.out.println("Map<String, List<String>> = "
+        + Streams.from(source).turn(To.group(it -> it.substring(0, 1))));
 }
 ```
