@@ -24,4 +24,4 @@ dependencies {
 
 ## Features
 - [collect](https://github.com/StanleyProjects/Streams/wiki/collect)
-- [sort out](https://github.com/StanleyProjects/Streams/wiki/Sorting-out)
+- [sort out and grouping](https://github.com/StanleyProjects/Streams/wiki/Sorting-out)
