@@ -1,3 +1,3 @@
 - [cutting](https://github.com/StanleyProjects/Streams/wiki/cutting)
 - [searching](https://github.com/StanleyProjects/Streams/wiki/searching)
-- grouping
+- [grouping](https://github.com/StanleyProjects/Streams/wiki/grouping)
