@@ -20,19 +20,10 @@ dependencies {
 ```
 
 ## May be
-create from:
-- `java.util.Collection`
-- `java.util.Map`
-- Array
-- `String`
-
-of:
-- one element
-- varargs
-
-range from `n` to `m`
-
-and `empty`
+- create from `java.util.Collection`, `java.util.Map`, Array, `java.lang.String`
+- of one element or varargs
+- range from `n` to `m`
+- `empty`
 
 see [details](https://github.com/StanleyProjects/Streams/wiki/Create)
 
