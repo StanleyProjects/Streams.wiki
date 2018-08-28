@@ -19,6 +19,23 @@ dependencies {
 }
 ```
 
+## May be
+create from:
+- `java.util.Collection`
+- `java.util.Map`
+- Array
+- `String`
+
+of:
+- one element
+- varargs
+
+range from `n` to `m`
+
+and `empty`
+
+see [details](https://github.com/StanleyProjects/Streams/wiki/Create)
+
 ## Functions
 - [basic](https://github.com/StanleyProjects/Streams/wiki/Basic-functions)
 
