@@ -24,7 +24,7 @@ array[2] = "three";
 Streams.from(array);
 ```
 
-- string
+- string ([details](https://github.com/StanleyProjects/Streams/wiki/Create-from-string))
 
 ```java
 Streams.from("my super string");
