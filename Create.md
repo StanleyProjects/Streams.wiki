@@ -37,7 +37,7 @@ Streams.of(1);
 Streams.of(1, 2, 3, 4, 5);
 ```
 
-- range
+- range ([details](https://github.com/StanleyProjects/Streams/wiki/Create-from-range))
 
 ```java
 Streams.range(10);
